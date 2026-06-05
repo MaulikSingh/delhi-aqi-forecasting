@@ -1,0 +1,27 @@
+# Data — too large, regenerate with download_hourly.py
+raw_station_data/
+processed/
+
+# Model checkpoints — too large
+checkpoints/
+
+# Generated figures
+figures/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
