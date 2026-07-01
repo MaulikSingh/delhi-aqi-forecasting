@@ -180,7 +180,7 @@ If you use this code, please cite:
 ```
 Bisht, M. S., & Singh, R. K. (2025). Spatiotemporal AQI Forecasting for Delhi
 Using a Hybrid Graph Attention Network with Transformer and Bidirectional LSTM.
-Lecture Notes in Computer Science (under review).
+Published by Elsevier https://www.sciencedirect.com/science/article/pii/S3051253026000099
 ```
 
 ---
